@@ -1,6 +1,6 @@
 # SchemaForge
 
-Autonomous local Data Engineering & AI Agent project powered by **DuckDB** and **Ollama** for automated schema profiling, self-healing SQL transformations, and Bronze-to-Silver Parquet lakehouse curation.
+Autonomous local Data Engineering & AI Agent project powered by **DuckDB** and **Groq API** for automated schema profiling, self-healing SQL transformations, and Bronze-to-Silver Parquet lakehouse curation.
 
 ---
 
@@ -15,13 +15,13 @@ Autonomous local Data Engineering & AI Agent project powered by **DuckDB** and *
                                          ▲
                                          │ Tool Calling & Reasoning Loop
                              +-----------------------+
-                             |     Ollama Agent      |
-                             |  (qwen3:4b / Llama3)  |
+                             |       Groq Agent      |
+                             | (openai/gpt-oss-120b) |
                              +-----------------------+
 ```
 
 - **Data Engine**: DuckDB (in-memory & file-based queries, SQL dialect with `QUALIFY`, `EXCLUDE`, `COLUMNS()`).
-- **AI & LLM Integration**: Ollama local models (`qwen3:4b` or user-defined) with tool-calling capabilities.
+- **AI & LLM Integration**: Groq API (`openai/gpt-oss-120b` or `openai/gpt-oss-20b`) with fast native tool-calling capabilities.
 - **Frontend / UI**: Streamlit web application (`src/schemaforge/app.py`) for live agent execution traces and lakehouse file exploration.
 - **Guardrails & Security**: Strict path sanitization (preventing directory traversal) and SQL injection / write-mutation blocks (`SELECT`, `WITH`, `DESCRIBE`, `SUMMARIZE` only).
 - **Tooling & CI**: `uv` package manager, Ruff linter/formatter, Pytest unit tests, and GitHub Actions CI.
@@ -60,11 +60,23 @@ schemaforge-agent/
 ### Prerequisites
 
 1. **Python 3.11+** installed on your system.
-2. **[Ollama](https://ollama.com/)** installed and running locally with your desired model pulled:
-   ```bash
-   ollama pull qwen3:4b
-   ```
+2. **Groq API Key**: Obtain your API key from the [Groq Console](https://console.groq.com/).
 3. **[uv](https://github.com/astral-sh/uv)** package manager (or standard `pip` / virtual environment).
+
+### Setting up `GROQ_API_KEY` for Local Testing
+
+To test SchemaForge locally, you must provide your Groq API key via environment variable export or a `.env` file:
+
+- **Option A: Export in terminal (current session)**
+  ```bash
+  export GROQ_API_KEY="gsk_your_groq_api_key_here"
+  ```
+
+- **Option B: Add to `.env` file**
+  Create a `.env` file in the root directory (`schemaforge-agent/.env`):
+  ```env
+  GROQ_API_KEY=gsk_your_groq_api_key_here
+  ```
 
 ### Installation
 

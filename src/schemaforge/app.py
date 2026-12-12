@@ -19,7 +19,7 @@ if "ui_chat" not in st.session_state:
 # --- SIDEBAR: File Upload & Silver Table Preview ---
 with st.sidebar:
     st.header("Data Lakehouse Explorer")
-    model_name = st.text_input("Ollama Model", value=DEFAULT_MODEL)
+    model_name = st.text_input("Groq Model", value=DEFAULT_MODEL)
 
     uploaded = st.file_uploader("Upload Raw File to Bronze", type=["csv", "parquet"])
     if uploaded:
