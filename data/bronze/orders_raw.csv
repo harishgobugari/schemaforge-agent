@@ -1,0 +1,6 @@
+order_id,customer_id,order_date,amount,status
+1001,C01,2026-11-01,$120.50,completed
+1002,C02,11/02/2026,85.00,COMPLETED
+1003,C99,2026-11-03,N/A,pending
+1003,C99,2026-11-03,N/A,pending
+1004,C03,invalid_date,$1,450.00,refunded

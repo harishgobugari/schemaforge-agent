@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "schemaforge-agent"
+version = "0.1.0"
+description = "Autonomous local Data Engineering agent using DuckDB and Ollama for schema profiling, self-healing SQL, and Bronze-to-Silver curation."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "duckdb>=2.0.1",
+    "ollama>=0.6.5",
+    "pyarrow>=26.0.1",
+    "streamlit>=1.68.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/schemaforge"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.7",
+]
