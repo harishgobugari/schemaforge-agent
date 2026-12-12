@@ -1,0 +1,457 @@
+{
+  "domains": {
+    "taxi": {
+      "generated_at": "2026-12-12T20:31:25",
+      "seed": 42,
+      "messiness_level": 0.77,
+      "date_range": [
+        "2025-09-29",
+        "2026-12-12"
+      ],
+      "base_rows": 50,
+      "business_context": {
+        "zones": 20,
+        "drivers": 25,
+        "company": "Pioneer Cabs"
+      },
+      "files": [
+        {
+          "file": "taxi/drivers.csv",
+          "rows_written": 26,
+          "columns": [
+            "driver_id",
+            "driver_name",
+            "vehicle_type",
+            "license_plate",
+            "hire_date",
+            "rating"
+          ]
+        },
+        {
+          "file": "taxi/trips.csv",
+          "rows_written": 53,
+          "columns": [
+            "trip_id",
+            "driver_id",
+            "pickup_ts",
+            "dropoff_ts",
+            "pickup_zone",
+            "dropoff_zone",
+            "passenger_count",
+            "distance_km",
+            "duration_min",
+            "surge_multiplier",
+            "base_fare",
+            "tip_amount",
+            "toll_amount",
+            "total_amount",
+            "payment_type"
+          ]
+        }
+      ],
+      "injected_issues": {
+        "mixed_date_formats": 35,
+        "missing_values": 18,
+        "inconsistent_casing_whitespace": 10,
+        "outliers": 6,
+        "numbers_as_formatted_strings": 5,
+        "duplicate_rows": 4,
+        "decimal_comma_strings": 3,
+        "trailing_whitespace": 2,
+        "placeholder_dates": 2,
+        "typos_in_categories": 2,
+        "mixed_units_km_vs_miles": 1,
+        "invalid_counts_negative_zero_999": 1,
+        "unordered_rows": 1,
+        "utf8_bom": 1
+      }
+    },
+    "ecommerce": {
+      "generated_at": "2026-12-12T20:31:25",
+      "seed": 42,
+      "messiness_level": 0.77,
+      "date_range": [
+        "2025-09-29",
+        "2026-12-12"
+      ],
+      "base_rows": 50,
+      "business_context": {
+        "customers": 60,
+        "products": 121,
+        "company": "BlueRiver Shop"
+      },
+      "files": [
+        {
+          "file": "ecommerce/customers.csv",
+          "rows_written": 62,
+          "columns": [
+            "customer_id",
+            "first_name",
+            "last_name",
+            "email",
+            "country",
+            "signup_date",
+            "segment",
+            "marketing_opt_in"
+          ]
+        },
+        {
+          "file": "ecommerce/products.csv",
+          "rows_written": 123,
+          "columns": [
+            "sku",
+            "product_name",
+            "category",
+            "unit_price",
+            "unit_cost",
+            "stock_qty"
+          ]
+        },
+        {
+          "file": "ecommerce/orders.csv",
+          "rows_written": 51,
+          "columns": [
+            "order_id",
+            "customer_id",
+            "order_ts",
+            "status",
+            "channel",
+            "payment_method",
+            "shipping_country",
+            "discount_code",
+            "shipping_fee",
+            "order_total",
+            "is_gift"
+          ]
+        },
+        {
+          "file": "ecommerce/order_items.csv",
+          "rows_written": 103,
+          "columns": [
+            "order_id",
+            "line_no",
+            "sku",
+            "quantity",
+            "unit_price"
+          ]
+        }
+      ],
+      "injected_issues": {
+        "missing_values": 43,
+        "mixed_boolean_encodings": 30,
+        "numbers_as_formatted_strings": 21,
+        "inconsistent_casing_whitespace": 20,
+        "mixed_date_formats": 19,
+        "typos_in_categories": 10,
+        "trailing_whitespace": 10,
+        "duplicate_rows": 6,
+        "outliers": 5,
+        "unordered_rows": 3,
+        "placeholder_dates": 2,
+        "order_total_mismatch_with_items": 1,
+        "invalid_emails": 1,
+        "invalid_counts_negative_zero_999": 1,
+        "trailing_summary_row": 1
+      }
+    },
+    "oil_gas": {
+      "generated_at": "2026-12-12T20:31:25",
+      "seed": 42,
+      "messiness_level": 0.77,
+      "date_range": [
+        "2025-09-29",
+        "2026-12-12"
+      ],
+      "base_rows": 50,
+      "business_context": {
+        "wells": 8,
+        "days": 30,
+        "basins": [
+          "North Sea",
+          "Bakken"
+        ],
+        "company": "Crestline Petroleum"
+      },
+      "files": [
+        {
+          "file": "oil_gas/wells.csv",
+          "rows_written": 8,
+          "columns": [
+            "well_id",
+            "basin",
+            "field",
+            "operator",
+            "well_type",
+            "lateral_length_ft",
+            "spud_date",
+            "latitude",
+            "longitude",
+            "status"
+          ]
+        },
+        {
+          "file": "oil_gas/daily_production.csv",
+          "rows_written": 247,
+          "columns": [
+            "well_id",
+            "prod_date",
+            "oil_bbl",
+            "gas_mcf",
+            "water_bbl",
+            "hours_on",
+            "choke_64ths",
+            "tubing_pressure_psi",
+            "casing_pressure_psi"
+          ]
+        },
+        {
+          "file": "oil_gas/commodity_prices.csv",
+          "rows_written": 30,
+          "columns": [
+            "price_date",
+            "wti_usd_per_bbl",
+            "henry_hub_usd_per_mmbtu"
+          ]
+        },
+        {
+          "file": "oil_gas/sensor_readings.jsonl",
+          "rows_written": 27,
+          "columns": [
+            "reading_id",
+            "well_id",
+            "ts",
+            "sensor_type",
+            "value",
+            "unit"
+          ]
+        }
+      ],
+      "injected_issues": {
+        "missing_values": 60,
+        "mixed_date_formats": 47,
+        "decimal_comma_strings": 44,
+        "outliers": 11,
+        "duplicate_rows": 9,
+        "placeholder_dates": 5,
+        "unordered_rows": 3,
+        "invalid_counts_negative_zero_999": 3,
+        "typos_in_categories": 2,
+        "inconsistent_casing_whitespace": 2,
+        "orphan_foreign_keys": 1,
+        "unit_label_missing": 1,
+        "mixed_units_in_sensor_data": 1,
+        "trailing_whitespace": 1,
+        "trailing_summary_row": 1,
+        "mixed_delimiters": 1,
+        "extra_index_column": 1,
+        "numbers_as_formatted_strings": 1,
+        "epoch_timestamps": 1
+      }
+    },
+    "shipping": {
+      "generated_at": "2026-12-12T20:31:25",
+      "seed": 42,
+      "messiness_level": 0.77,
+      "date_range": [
+        "2025-09-29",
+        "2026-12-12"
+      ],
+      "base_rows": 50,
+      "business_context": {
+        "ports": 12,
+        "vessels": 10,
+        "bunker_usd_per_ton": 505.0,
+        "company": "Harbor Maritime"
+      },
+      "files": [
+        {
+          "file": "shipping/ports.csv",
+          "rows_written": 12,
+          "columns": [
+            "port_code",
+            "port_name",
+            "latitude",
+            "longitude",
+            "avg_congestion_days"
+          ]
+        },
+        {
+          "file": "shipping/vessels.csv",
+          "rows_written": 11,
+          "columns": [
+            "imo",
+            "vessel_name",
+            "vessel_type",
+            "flag",
+            "built_year",
+            "capacity_dwt",
+            "operator"
+          ]
+        },
+        {
+          "file": "shipping/shipments.csv",
+          "rows_written": 50,
+          "columns": [
+            "shipment_id",
+            "vessel_imo",
+            "origin_port",
+            "dest_port",
+            "departure_ts",
+            "planned_arrival_ts",
+            "actual_arrival_ts",
+            "cargo_type",
+            "weight_tons",
+            "distance_nm",
+            "freight_cost_usd",
+            "fuel_cost_usd",
+            "delay_hours",
+            "status",
+            "is_hazmat"
+          ]
+        },
+        {
+          "file": "shipping/ais_positions.jsonl",
+          "rows_written": 64,
+          "columns": [
+            "shipment_id",
+            "imo",
+            "ts",
+            "lat",
+            "lon",
+            "speed_knots",
+            "heading_deg"
+          ]
+        }
+      ],
+      "injected_issues": {
+        "mixed_date_formats": 43,
+        "missing_values": 30,
+        "mixed_boolean_encodings": 18,
+        "decimal_comma_strings": 8,
+        "typos_in_categories": 7,
+        "numbers_as_formatted_strings": 7,
+        "epoch_timestamps": 6,
+        "placeholder_dates": 4,
+        "inconsistent_casing_whitespace": 4,
+        "duplicate_rows": 3,
+        "unordered_rows": 2,
+        "mixed_units_tonnes_vs_lbs": 1,
+        "extra_index_column": 1,
+        "trailing_whitespace": 1,
+        "trailing_summary_row": 1,
+        "outliers": 1
+      }
+    },
+    "streaming": {
+      "generated_at": "2026-12-12T20:31:25",
+      "seed": 42,
+      "messiness_level": 0.77,
+      "date_range": [
+        "2025-09-29",
+        "2026-12-12"
+      ],
+      "base_rows": 50,
+      "business_context": {
+        "users": 60,
+        "titles": 150,
+        "plan_prices_usd": {
+          "free": 0.0,
+          "basic": 7.99,
+          "standard": 12.99,
+          "premium": 17.99
+        },
+        "company": "Harbor Play"
+      },
+      "files": [
+        {
+          "file": "streaming/users.csv",
+          "rows_written": 61,
+          "columns": [
+            "user_id",
+            "signup_date",
+            "plan",
+            "country",
+            "birth_year",
+            "device_pref",
+            "churn_date"
+          ]
+        },
+        {
+          "file": "streaming/content_catalog.csv",
+          "rows_written": 152,
+          "columns": [
+            "content_id",
+            "title",
+            "content_type",
+            "genre",
+            "duration_min",
+            "release_year",
+            "maturity_rating",
+            "license_cost_usd"
+          ]
+        },
+        {
+          "file": "streaming/billing_part1.csv",
+          "rows_written": 323,
+          "columns": [
+            "invoice_id",
+            "user_id",
+            "billing_month",
+            "plan",
+            "amount_usd",
+            "currency",
+            "payment_status"
+          ]
+        },
+        {
+          "file": "streaming/billing_part2.csv",
+          "rows_written": 323,
+          "columns": [
+            "Invoice Id",
+            "User Id",
+            "Billing Month",
+            "Plan",
+            "Amount Usd",
+            "Currency",
+            "Payment Status"
+          ]
+        },
+        {
+          "file": "streaming/watch_events.jsonl",
+          "rows_written": 57,
+          "columns": [
+            "event_id",
+            "session_id",
+            "user_id",
+            "content_id",
+            "event_type",
+            "event_ts",
+            "position_sec",
+            "device",
+            "bitrate_kbps",
+            "country",
+            "cdn_node",
+            "ad_impressions",
+            "buffer_ms"
+          ]
+        }
+      ],
+      "injected_issues": {
+        "missing_values": 157,
+        "mixed_date_formats": 146,
+        "inconsistent_casing_whitespace": 132,
+        "typos_in_categories": 57,
+        "numbers_as_formatted_strings": 28,
+        "duplicate_rows": 23,
+        "placeholder_dates": 13,
+        "schema_drift_nested_v2_events": 13,
+        "outliers": 11,
+        "trailing_whitespace": 7,
+        "unordered_rows": 4,
+        "invalid_counts_negative_zero_999": 2,
+        "epoch_timestamps": 2,
+        "header_style_drift_across_files": 1
+      }
+    }
+  }
+}

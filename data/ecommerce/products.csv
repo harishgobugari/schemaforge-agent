@@ -1,0 +1,124 @@
+sku,product_name,category,unit_price,unit_cost,stock_qty
+SKU-00083,Eco Speaker,Electronics,57.53,27.61,85
+SKU-00049,Essential Lipstick,Beauty,6.77,$4.60,608
+SKU-00105,Classic Cookware Set,Home & Kitchen,70.12,33.14,347
+SKU-00048,Pro Biography,BOOKS,19.04,11.01,50
+SKU-00111,Eco Monitor,Electronics,82.98,57.65,493
+SKU-00091,Mini Kettle,Home & Kitchen,48.92,38.87,44
+SKU-00084,Pro Bike Helmet,Sports,282.37,182.26,788
+SKU-00024,Mini Perfume,Beauty,61.31,44.49,163
+SKU-00015,Deluxe Backpack,n/a,121.86,88.93,142
+SKU-00068,Pro Novel,N/A,14.83,11.59,248
+SKU-00074,Classic Backpack,Fashion,32.92,22.32,11
+SKU-00070,Deluxe Charger,Electronics,39.38,28.37,469
+SKU-00011,Deluxe Board Game,Toys,11.45,5.86,384
+SKU-00021,Essential Monitor,Electronics,34.44,17.03,189
+SKU-00028,Mini Watch,Fashion,143.86,72.98,387
+SKU-00023,Eco Sneakers,Fashion,29.98,20.99,733
+SKU-00044,Smart Charger,Electronics,65.03,45.02,472
+SKU-00106,Mini Atlas,Books,31.59,17.96,374
+SKU-00029,Ultra Board Game,Toys,10.5,4.74,487
+SKU-00019,Mini Lamp,Home & Kitchen,105.22,NULL,710
+SKU-00097,Classic Dumbbells,Sports,127.07,86.65,94
+SKU-00088,Essential Perfume,Beauty,27.41,12.97,201
+SKU-00062,Classic Running Belt,Sports,23.61,10.69,664
+SKU-00112,Essential Serum,Beauty,18.04,10.54,625
+SKU-00102,Ultra Vacuum,Home & Kitchen,231.09,165.72,44
+SKU-00095,Pro Vacuum,Home & Kitchen,36.08,23.11,605
+SKU-00109,Ultra Vacuum,Home & Kitchen,17.46,,152
+SKU-00078,Mini Board Game,Toys,61.56,48.45,648
+SKU-00076,Mini Puzzle,Toys,21.4,11.2,764
+SKU-00069,Pro Headphones,Electronics,194.17,93.73,197
+SKU-00064,Eco Shampoo,Beauty,6.15,2.77,492
+SKU-00026,Deluxe Charger,Electronics,1033.02,565.97,767
+SKU-00118,Classic Novel,Books,13.65,8.87,133
+SKU-00121,Classic Camera,Electronics,528.15,343.45,115
+SKU-00041,Classic Headphones,Electronics,71.31,39.97,489
+SKU-00045,Smart Blender,Home & Kitchen,270.6,176.46,796
+SKU-00022,Pro Speaker,Electronics,393.16,180.3,11
+SKU-00059,Ultra Camera,Electronics,36.49 USD,25.09,164
+SKU-00093,Ultra Running Belt,Sports,43.13,32.9,117
+SKU-00035,Smart Bike Helmet,Sports,138.76,$79.96,269
+SKU-00096,Eco Biography,Books,32.01,23.05,302
+SKU-00117,Smart Cookbook,Books,10.44,7.7,27
+SKU-00033,Pro Tent,Sports,300.92,214.59,484
+SKU-00108,Pro Board Game,Toys ,45.67,28.74,765
+SKU-00110,Pro Watch,Fashion,61.51,41.7,79
+SKU-00115,Mini Kettle,Hoem & Kitchen,51.68,28.93,320
+SKU-00027,Classic Blender,Home & Kitchen,211.68,138.71,567
+SKU-00007,Classic Jacket,Fashion,120.32,69.95,23
+SKU-00009,Essential Cookware Set,Home & Kitchen,42.51,26.76,738
+SKU-00081,Essential Dumbbells,Sports,29.5,15.83,378
+SKU-00004,Ultra Jacket,Fashion,113.86,n/a,512
+SKU-00032,Mini Serum,Beauty,17.25,11.23,505
+SKU-00080,Smart Plush,Toys,14.21,7.52,616
+SKU-00039,Pro Cookware Set,Home & Kitchen,16.03,9.45,454
+SKU-00053,Mini Puzzle,Toys,21.64,13.84,186
+SKU-00055,Ultra Cookbook ,Books,12.97,6.51,728
+SKU-00090,Essential Building Set,Toys,23.46,18.61,143
+SKU-00030,Ultra Monitor,Electronics,166.53,114.47,460
+SKU-00065,Smart Biography,Books,16.62,8.63,646
+SKU-00051,Eco Biography,Books ,35.26,17.3,97
+SKU-00038,Smart Jacket,,NA,15.79,651
+SKU-00025,Deluxe Guide,Books,5.47,3.19,340
+SKU-00087,Essential Tent,Sports,283.83,194.65,116
+SKU-00008,Classic Running Belt,Sports,88.26,69.63,349
+SKU-00001,Essential Watch,Fashion,26.96 USD,12.86,611
+SKU-00056,Classic Charger,Electronics,49.76,31.4,724
+SKU-00066,Essential Lipstick,Beauty,8.1,5.88,670
+SKU-00016,Deluxe Lamp,Home & Kitchen,18.69,12.82,535
+SKU-00012,Smart Bike Helmet,Sports,15.23,8.91,739
+SKU-00104,Ultra Building Set,Toys,9.35,4.89,417
+SKU-00043,Essential Camera,Electronics,42.28,32.03,287
+SKU-00003,Smart Shampoo,Beauty,38.2,30.28,245
+SKU-00034,Smart Plush,Toys,10.45,5.45,36
+SKU-00052,Classic Jeans,Fashion,54.61,35.47,190
+SKU-00054,Classic Robot Kit,Toys,21.58,13.97,38
+SKU-00077,Pro Building Set,Toys,38.29,22.81,567
+SKU-00013,Ultra Lipstick,Beauty,20.53,14.59,453
+SKU-00067,Pro Dumbbells,Sports,11.92,6.07,102
+SKU-00082,Smart Yoga Mat,Sports,"144,53",111.27,n/a
+SKU-00100,Eco Kettle,Home & Kitchen,76.55,42.53,798
+SKU-00072,Deluxe Building Set,Toys,36.98,18.49,164
+SKU-00119,Pro Cookware Set,Home & Kitchen,238.91,,346
+SKU-00116,Mini Tent,Sports,81.12,54.79,87
+SKU-00002,Mini Serum,Beauty,72.03,53.09,?
+SKU-00113,Classic Monitor,-,None,52.73,30
+SKU-00103,Eco Lamp,Home & Kitchen,17.87,9.12,405
+SKU-00014,nan,Home & Kitchen,9.93,7.00 USD,238
+SKU-00018,Smart Lipstick,Beauty,29.18,231.28,295
+SKU-00087,Essential Tent,Sports,283.83,194.65,116
+SKU-00094,Smart Charger,Electronics,644.98,295.1,381
+SKU-00058,Deluxe Yoga Mat,Sports,34.35,23.46,358
+SKU-00092,Deluxe Bike Helmet,Sports,294.46,142.97,272
+SKU-00031,Ultra Monitor,?,"1,020.56",795.83,98
+SKU-00114,Essential Puzzle,Toys,70.6,44.49,720
+SKU-00057,Classic Cookbook,Books,10.66,4.83,472
+SKU-00099,Ultra Monitor,Electronics,110.66,85.71,50
+SKU-00071,Mini Vacuum,Home & Kitchen,9.55,568.19,597
+SKU-00040,Ultra Plush ,Toys,34.18 USD,18.79,151
+SKU-00073,Ultra Biography,Books,6.79,4.14,769
+SKU-00017,Eco Atlas,Books,10.51,5.42,463
+SKU-00120,Essential Building Set,Toys,23.62,15.07,62
+SKU-00010,Deluxe Yoga Mat,Sports,72.97,46.99,156
+SKU-00107,Essential Atlas,Books,6.45,4.26,250
+SKU-00063,Essential Jeans,Fashion,57.57 USD,45.63,513
+SKU-00098,Eco Vacuum,Home & Kitchen,79.14,61.87,577
+SKU-00089,Smart Running Belt,Sports,90.05,59.81,532
+SKU-00046,Smart Jacket,Fashion,38.0,18.4,232
+SKU-00101,Eco Bike Helmet,Sports,28.73,21.93,16
+SKU-00037,Essential Perfume,Beauty,-,5.18,765
+SKU-00060,Deluxe Dumbbells,Sports,251.78,133.62,667
+SKU-00006,nan,Toys,15.82,10.44,169
+SKU-00047,Deluxe Headphones,null,501.75,368.54,32
+SKU-00086,Ultra Watch,Fashion,22.89,10.31,380
+SKU-00061,Ultra Plush,Toys,24.93,18.12,326
+SKU-00108,Pro Board Game,Toys ,45.67,28.74,765
+SKU-00036,Pro Yoga Mat,Sports,45.43,33.74,380
+SKU-00075,Eco Cookbook,Books,5.55,2.86,236
+SKU-00050,Essential Jeans,Fashion,56.06,25.63,350
+SKU-00042,Classic Dumbbells,Sports,84.87,62.22,628
+SKU-00005,Ultra Moisturizer,Beauty,18.86,13.1,327
+SKU-00085,Essential Plush,Toys,9.85,7.43,438
+SKU-00079,Ultra Monitor,Electronics,103.82,52.52,100
+SKU-00020,Ultra Camera,Electronics,121.8,96.0,519

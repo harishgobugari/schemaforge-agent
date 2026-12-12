@@ -1,0 +1,27 @@
+{"reading_id": "R0000024", "well_id": "W-0002", "ts": "2026-11-13T09:07:30Z", "sensor_type": "NULL", "value": 1413.2, "unit": "N/A"}
+{"reading_id": "R0000017", "well_id": "W-0007", "ts": "2026-12-06T14:10:36Z", "sensor_type": "casing_pressure", "value": 1722.89, "unit": "psi"}
+{"reading_id": "R0000015", "well_id": "W-0003", "ts": "2026-11-15T16:04:19Z", "sensor_type": "null", "value": "None", "unit": "F"}
+{"reading_id": "R0000016", "well_id": "W-0001", "ts": "2026/12/05 17:26:17", "sensor_type": "wellhead_temp", "value": 204.92, "unit": "F"}
+{"reading_id": "R0000023", "well_id": "W-0002", "ts": "2026-12-05T17:27:05Z", "sensor_type": "flow_rate", "value": "None", "unit": "bbl/d"}
+{"reading_id": "R0000011", "well_id": "W-0002", "ts": "2026-11-29T05:24:32Z", "sensor_type": "casing_pressure", "value": 2184.24, "unit": "psi"}
+{"reading_id": "R0000006", "well_id": "W-0006", "ts": "", "sensor_type": "tubing_pressure", "value": 1407.51, "unit": "psi"}
+{"reading_id": "R0000018", "well_id": "W-0004", "ts": "2026-11-27T12:48:31Z", "sensor_type": "wellhead_temp", "value": "-", "unit": "F"}
+{"reading_id": "R0000013", "well_id": "W-0006", "ts": "2026-11-24T13:30:49Z", "sensor_type": "casing_pressure", "value": 740.86, "unit": "null"}
+{"reading_id": "R0000005", "well_id": "W-0005", "ts": "2026-11-13T21:05:32Z", "sensor_type": "wellhead_temp", "value": 161.11, "unit": null}
+{"reading_id": "R0000001", "well_id": "W-0006", "ts": "2026-11-28T23:58:23Z", "sensor_type": "wellhead_temp", "value": 106.98, "unit": "F"}
+{"reading_id": "R0000009", "well_id": "W-0004", "ts": "2026-11-13T04:56:26Z", "sensor_type": "wellhead_temp", "value": 102.83, "unit": "F"}
+{"reading_id": "R0000003", "well_id": "W-0007", "ts": "2026-11-27T12:02:26Z", "sensor_type": "wellhead_temp", "value": 106.44, "unit": "F"}
+{"reading_id": "R0000008", "well_id": "W-0002", "ts": "2026-11-26T04:04:23Z", "sensor_type": "tubing_pressure", "value": 2566.33, "unit": "psi"}
+{"reading_id": "R0000007", "well_id": "W-0008", "ts": "2026/12/11 02:33:24", "sensor_type": "Casing_Pressure", "value": 1622.39, "unit": "psi"}
+{"reading_id": "R0000021", "well_id": "W-0003", "ts": "2026-12-07T08:51:29Z", "sensor_type": "casing_pressure", "value": 331.95, "unit": "psi"}
+{"reading_id": "R0000002", "well_id": "W-0003", "ts": "2026-11-26T08:47:44Z", "sensor_type": "nan", "value": 188.59, "unit": "bbl/d"}
+{"reading_id": "R0000022", "well_id": "W-0007", "ts": "2026-11-14T05:27:59Z", "sensor_type": "casing_pressure", "value": 2766.43, "unit": "psi"}
+{"reading_id": "R0000012", "well_id": "W-0003", "ts": "13-Nov-2026 19:54:51", "sensor_type": "wellhead_temp", "value": 90.13, "unit": "C"}
+{"reading_id": "R0000020", "well_id": "W-0005", "ts": "2026-12-06T23:18:19Z", "sensor_type": "wellhead_temp", "value": 153.48, "unit": "F"}
+{"reading_id": "R0000014", "well_id": "W-0001", "ts": 1794951624000, "sensor_type": "tubing_pressure", "value": 1024.88, "unit": "psi"}
+{"reading_id": "R0000019", "well_id": "W-0004", "ts": "NULL", "sensor_type": "casing_pressure", "value": 1119.62, "unit": "psi"}
+{"reading_id": "R0000025", "well_id": "W-0004", "ts": "2026-11-17T16:53:56Z", "sensor_type": "casing_pressure", "value": 896.71, "unit": "psi"}
+{"reading_id": "R0000025", "well_id": "W-0004", "ts": "2026-11-17T16:53:56Z", "sensor_type": "casing_pressure", "value": 896.71, "unit": "psi"}
+{"reading_id": "R0000010", "well_id": "W-0006", "ts": "2026-11-17T05:08:50Z", "sensor_type": "tubing_pressure", "value": 936.59, "unit": "psi"}
+{"reading_id": "R0000010", "well_id": "W-0006", "ts": "2026-11-17T05:08:50Z", "sensor_type": "tubing_pressure", "value": 936.59, "unit": "psi"}
+{"reading_id": "R0000004", "well_id": "W-0005", "ts": "2026-11-30T12:36:27Z", "sensor_type": "wellhead_temp", "value": 122.75, "unit": "F"}

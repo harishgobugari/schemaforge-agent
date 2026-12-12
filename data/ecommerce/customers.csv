@@ -1,0 +1,63 @@
+customer_id,first_name,last_name,email,country,signup_date,segment,marketing_opt_in
+C000001,nan,Ivanov,emma.ivanov12@outlook.com,US ,2023-12-31,new,false
+C000002,Omar,Smith,omar.smith19@company.io,US,2025-09-11,regular,true
+C000003,Chen,Lopez,CHEN.LOPEZ64@COMPANY.IO,UK,2025-05-29,new,true
+C000004,Nora,Nguyen,nora.nguyen70@outlook.com,UK,2024-03-26,new,false
+C000005,Omar,Nguyen,omar.nguyen23@yahoo.com,US,2024-12-04,new,None
+C000006,Fatima,Khan,fatima.khan55@yahoo.com,BR,2025-02-18,regular,NULL
+C000007,Nora,Haddad,nora.haddad19@icloud.com,US ,2025-02-10,new,0
+C000008,Kenji ,Singh,kenji.singh87@company.io,DE,03 Nov 2024,new,T
+C000009,Priya,Martin,priya.martin30@yahoo.com,US,2024-02-01,regular,true
+C000010,Priya,Lopez,priya.lopez58@proton.me,US,2023-10-30,regular,true
+C000011,?,Mueller,hugo.mueller57@yahoo.com,US,2024-04-14,regular,true
+C000012,Aarav,Chen,aarav.chen82@icloud.com,IN,2024-05-11,new,true
+C000013,Noah ,Kim,noah.kim90@yahoo.com,IN,2023-10-05,regular,true
+C000014,Yuki,Silva,yuki.silva93@icloud.com,US,2024-12-29,new,no
+C000015,?,Smith ,nora.smith43@outlook.com,US,2025-08-19,vip,0
+C000016,Noah,Khan,noah.khan65@outlook.com,UK,2025-04-13,regular,true
+C000017,-,Chen,chen.chen22@outlook.com,IN,2023-08-08,regular,true
+C000018,Mateo,Sato ,mateo.sato48@icloud.com,FR,2024-10-27,new,false
+C000019,Olivia,Okafor,olivia.okafor46@company.io,US ,01/01/1900,regular,true
+C000020,Mateo ,Silva,mateo.silva82@proton.me,US,2024-08-17,regular,true
+C000021,Sofia,Silva,sofia.silva73@proton.me,NL,2023-10-07,vip,true
+C000022,Olivia,Chen,olivia.chen87@icloud.com,IN,2025-04-21,new,false
+C000023,Mateo,Rossi,mateo.rossi40@gmail.com,US,2024/05/22,regular,N
+C000024,Noah,Khan,noah.khan98@company.io,US,2023-06-20,regular,false
+C000025,Sofia,Martin,"sofia.martin49@outlook,com",DE,2023-05-03,vip,true
+C000025,Sofia,Martin,"sofia.martin49@outlook,com",DE,2023-05-03,vip,true
+C000026,Amara,Kim,amara.kim75@gmail.com,IN,2023-11-16,regular,true
+C000027,Diego,Martin,DIEGO.MARTIN45@PROTON.ME,NL,2023-05-31,regular,F
+C000028,Noah,Mueller,noah.mueller72@icloud.com,US,2024-10-28,new,true
+C000029,Fatima,Ivanov,fatima.ivanov52@outlook.com,UK,2024-06-03,new,true
+C000030,Liam,Brown,liam.brown92@icloud.com,US,2023/07/21,vip,true
+C000031,Omar,Patel,omar.patel20@icloud.com,DE,2023-04-19,regular,1
+C000032,Mateo,Patel ,mateo.patel38@icloud.com,UK,2024-09-12,regular,true
+C000033,Omar,Dubois,omar.dubois19@yahoo.com,UK,2023-09-16,regular,1
+C000034,Liam,Larsen,liam.larsen92@yahoo.com,US,2023-12-03,None,true
+C000035,Sofia,Silva,sofia.silva23@outlook.com,UK,2023-05-27,regular,true
+C000036,Zoe,Smith,zoe.smith52@outlook.com, US,2023/06/10,new ,true
+C000037,Olivia,Smith,olivia.smith12@icloud.com,UK,2023-10-27,vip,true
+C000038,Priya,Dubois,priya.dubois60@company.io,FR,09-15-2025,regular,false
+C000038,Priya,Dubois,priya.dubois60@company.io,FR,09-15-2025,regular,false
+C000039,Aarav,Nguyen,aarav.nguyen83@outlook.com,US,2024-08-16,new,T
+C000040,Omar,Kim,omar.kim64@outlook.com,UK,2023-05-18,regular,true
+C000041,Omar,Rossi,omar.rossi64@company.io,UK,2023-08-04,regular,true
+C000042,Lucas,Martin,lucas.martin17@proton.me,IN,2023-06-23,regular,yes
+C000043,Olivia,Haddad,olivia.haddad27@icloud.com,US,2024-12-31,new,true
+C000044,Sofia,Lopez,sofia.lopez11@proton.me,US,01-10-2024,new,yes
+C000045,Noah,Singh,NOAH.SINGH30@ICLOUD.COM,CA,2025-05-24,new,true
+C000046,Ines,Okafor,ines.okafor71@icloud.com, DE,2024/11/16,vip,true
+C000047,Nora,Chen,nora.chen93@outlook.com,IN,2025-05-19,regular,false
+C000048,Emma,Lopez ,emma.lopez25@proton.me,AU,2024-11-22,regular,true
+C000049,Priya,Rossi,priya.rossi99@icloud.com,DE,2025-07-21,regular,true
+C000050,Aarav,Okafor,aarav.okafor39@company.io,BR,2025-08-02,new,no
+C000051,Omar,Brown,omar.brown57@company.io,IN,2023-06-05,regular,false
+C000052,Liam,Ivanov,,us,2023-12-12,new,F
+C000053,Kenji ,Sato,kenji.sato30@company.io,DE,2024-06-19,regular,false
+C000054,Omar,Khan,omar.khan16@outlook.com,BR,2023-11-01,regular,false
+C000055,Aarav,Brown,aarav.brown5@icloud.com,BR,09-06-2024,new,true
+C000056,Sofia,Chen,sofia.chen45@proton.me,US,2024-11-07,regular,true
+C000057,Ines,Dubois,ines.dubois29@icloud.com,NL,2025-06-06,regular,true
+C000058,Zoe,Silva,zoe.silva86@gmail.com,IN,25/10/2024,-,yes
+C000059,Yuki,Smith,yuki.smith62@company.io,CA,2024-10-06,regular,true
+C000060,Liam,Rossi,liam.rossi17@yahoo.com,CA,2023-08-09,vip,false

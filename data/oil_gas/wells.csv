@@ -1,0 +1,10 @@
+well_id,basin,field,operator,well_type,lateral_length_ft,spud_date,latitude,longitude,status
+W-0003,Bakken,Sato Field,Meridian E&P,horizontal,6823,2026-07-19,48.6405,-102.48637,shut_in
+W-0001,North Sea,Singh Field,Boreal Energy,horizontal,6631,2024-07-05,58.97057,1.42553,producing
+W-0004,Bakken,Sato Field,Sandhill Resources,horizontal,10827,9999-12-31,47.23169,-102.4873,producing
+W-0007,Bakken,Singh Field,Redstone Operating,horizontal,6991,2026-02-28,47.93435,-102.51179,producing
+W-0006,North Sea,Patel Field ,Boreal Energy,horizontal,None,29 Oct 2024,57.91216,2.19701,producing 
+W-0002,Baken,Ivanov Field,Meridian E&P,horizontal,6860,2024-07-02,47.14688,-103.23277,producing
+W-0008,Bakken,Brown Field,Coastal Drilling Co,horizontal,10769,2024-11-25,48.79158,-102.55387,producing
+W-0005,Bakken,Larsen Field,Coastal Drilling Co,horizontal,11831,26 Feb 2025,null,-103.36694,producnig
+TOTAL ROWS,8

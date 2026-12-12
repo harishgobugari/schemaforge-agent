@@ -1,0 +1,153 @@
+content_id,title,content_type,genre,duration_min,release_year,maturity_rating,license_cost_usd
+CT00052,Silent Empire,series,drama,57,2012,R,47842.4
+CT00121,Hidden Protocol,series,drama,-1,2024,PG,908409.37
+CT00134,Midnight Horizon,movie,sci-fi,165,1997,PG-13,341746.23
+CT00138,Electric Signal,documentary,horror,88,1994,N/A,6825.5
+CT00016,-,movie ,comeyd,132,2003,PG-13,307138.3
+CT00089,Wild Garden,documentary,sci-fi,73,1992,PG-13,2451.96
+CT00045,Wild Tide,live,romance,159,2008,TV-MA,2183.98
+CT00129,Silent Tide,documentary,action,71,2002,R,12351.46
+CT00113,Broken Tide,series,thriller,50,2016,TV-MA,30680.25
+CT00120,Broken Horizon,documentary,romance,83,1996,PG-13,-2052.71
+CT00083,Neon Circuit,movie,actino,151,2016,PG-13,93281.66
+CT00135,Silent Signal ,documentary,thriller,64,1993,NA,11230.58
+CT00007,Midnight Horizon,series,action,39,2026,PG-13,383814.82
+CT00093,Broken Garden,documentary,thriller,87,2019,TV-MA,373705.08
+CT00059,Hidden Empire,series,drama,44,2007,PG,427156.74
+CT00041,Crimson Echoes,movie,drama,166,1995,PG,369141.22
+CT00123,Hidden Circuit ,live,thriller,173,1997,PG-13,625138.18
+CT00087,Wild Echoes,series,horror,48,2020,G,51125.45
+CT00039,Wild Horizon,documentary,horror,,2004,R,16240.94
+CT00115,Midnight Horizon,movie,documentary,166,2004,TV-MA,58406.77
+CT00071,N/A,movie,comedy,93,1991,TV-MA,30326.5
+CT00108,Last Tide,documentary,thriller,53,1991,PG,11338.46
+CT00097,Electric Echoes,live,sci-fi,165,1992,TV-MA,133113.68
+CT00054,Silent Tide,movie,horror,94,2018,R,39561.09
+CT00139,Hidden Tide,series,romance,41,1995,-,6291.62
+CT00080,Neon Empire,series,horror,56,2020,PG,8908.18
+CT00069,Electric Kingdom,series,drama,34,2006,None,743092.88
+CT00072,Broken Echoes,series,comedy,29,2000,TV-MA,"$5,543.96"
+CT00008,Neon Echoes ,movie,drama,121,2002,PG-13,NA
+CT00124,Lost Harvest,movie,horror,152,1992,PG-13,2796.37
+CT00040,Silent Circuit,series,horror,23,2000,PG-13,10668.74
+CT00145,Electric Garden,series,thriller,36,2020,TV-MA,36107.62
+CT00062,Neon Empire,movie,animatino,99,1995,R,21359.51
+CT00081,Hidden Kingdom,movie,romance,88,1993,TV-MA,1002632.52
+CT00048,Neon Harvest,n/a,horror,31,2016,G,29059.19
+CT00014,Last Echoes,movie,romance,168,2025,R,9301.57
+CT00057,n/a,series,sci-fi,47,2001,PG-13,nan
+CT00079,Wild Horizon ,series,action,44,1990,PG,968873.81
+CT00006,Crimson Garden,series,thriller,41,2007,PG-13,"8,215.67"
+CT00109,Midnight Harvest,movie,drama,NULL,2007,TV-MA,NA
+CT00033,Last Tide,Live,comedy,151,2019,TV-MA,64396.56
+CT00136,Crimson Harvest,series,thriller,39,1994,TV-MA,750508.36
+CT00020,Last Protocol,series,animation,35,2024,R,36490.26
+CT00150,Neon Horizon,series,sci-fi,38,1998,G,1244522.24
+CT00060,Midnight Echoes,series,sci-fi,0,1996,nan,15951.63
+CT00047,Lost Signal,movie,horror,155,2010,TV-MA,20224.76
+CT00012,Neon Protocol,series,documentary,32,2014,PG-13,3711.14
+CT00116,Lost Signal,documentary,documentary,97,2024,R,5137.88
+CT00037,Crimson Echoes,movie,horror,125,2007,R,7950.12
+CT00130,Lost Kingdom,documentary,thriller,81,1997,PG-13,18925.62
+CT00106,Wild Protocol ,movie,horror,156,1999,PG,"14,068.35"
+CT00004,Last Echoes,series,thriller,47,2009,PG,"$91,939.81"
+CT00051,Hidden Kingdom,series,thriller,36,2026,PG-13,1432985.2
+CT00040,Silent Circuit,series,horror,23,2000,PG-13,10668.74
+CT00106,Wild Protocol ,movie,horror,156,1999,PG,"14,068.35"
+CT00015,Silent Protocol,series,animation,?,2016,PG-13,4595.17
+CT00101,Last Kingdom,nan,sci-fi,89,2012,G,171020.82
+CT00065,Wild Protocol,DOCUMENTARY,animation,82,2018,R,443381.79
+CT00095,Lost Protocol,movie,documentary,164,2013,G,72674.71
+CT00036,Lost Echoes,series,draam,26,2011,PG,20807.41
+CT00056,Wild Garden,live,romance,178,,G,"2973,51"
+CT00027,Silent Protocol,movie,comedy,103,2000,G,70222.35
+CT00112,?,series,sci-fi,31,2024,R,233170.92
+CT00141,Lost Harvest,series,sci-fi,26,2012,G,7688.16
+CT00076,Crimson Garden,series,,55,1993,PG-13,97660.71
+CT00118,Silent Garden,series,romance,30,1990,PG-13,852979.09
+CT00067,Lost Harvest,series,thriller,28,2014,G,null
+CT00038,Electric Harvest,movie,action,121,2002,TV-MA,1017054.7
+CT00107,Broken Kingdom,series,action,32,2015,R,746430.59
+CT00024,Silent Kingdom,movie,action,106,2007,PG,11218.27
+CT00082,Electric Circuit,series,animation,40,2022,PG,334776.72
+CT00023,Last Kingdom,movie,documentary,137,2000,R,30557.09
+CT00133,Last Garden,movie,action,130,2019,R,25828.06
+CT00102,Hidden Tide ,movie,thriller,170,2018,nan,19582.32
+CT00149,Electric Circuit,series,thriller,23,2023,R,245212.09
+CT00050,Crimson Circuit,series,romance,24,2021,PG,1196844.11
+CT00085,Electric Echoes,movie,documentary,144,2018,TV-MA,2641.2
+CT00001,Crimson Echoes,series,null,47,2018,G,1912141.84
+CT00140,Hidden Signal,movie,romance,153,2002,R,7800.62
+CT00025,?,series,sci-fi,59,1995,TV-MA,1039935.04
+CT00017,Hidden Echoes,series,Romance,60,2016,TV-MA,1234935.71
+CT00110,Last Kingdom,nan,comedy,131,,TV-MA,54491.61
+CT00002,Electric Signal,series,romance,59,2022,R,41298.59
+CT00090,Wild Protocol,live,animation,153,2012,R,97656.69
+CT00114,Electric Protocol,documentary,action,78,2007,NULL,3109.66
+CT00070,Hidden Tide,series,action,23,2006,PG-13,11923.09
+CT00068,Electric Circuit,movie,drama,150,2023,Pg,5010.23
+CT00144,Lost Empire,series,documentary,56,None,PG,431614.99
+CT00043,Lost Protocol,NULL,documentary,89,2019,TV-MA,29673.23
+CT00061,Wild Echoes,series,null,38,1991,PG-13,35440.45
+CT00030,Broken Protocol,series,documentary,24,2009,PG,856912.58
+CT00148,Crimson Harvest, series,action,25,NULL,TV-MA,223852.89
+CT00032,Broken Kingdom,documentary,romance,75,2002,G,21091.04
+CT00142,Midnight Harvest,null,romance,82,2015,PG-13,490332.64
+CT00035,Silent Circuit,series,romance,29,1994,TV-MA,NA
+CT00125,Hidden Circuit,movie,comedy,117,1992,TV-MA,554667.98
+CT00003,Last Garden,movie,romance,138,2005,TV-MA,1547489.95
+CT00058,null,series,documentary,23,2016,R,"12611,78"
+CT00104,Electric Horizon,movie,comedy,94,1992,PG-13,58128.11
+CT00077,Neon Circuit,movie,action,149,2004,PG,5327.62
+CT00034,Lost Empire,movie,documentary,117,2026,G,26679.98
+CT00044,Crimson Harvest,series,sci-fi,34,2019,G,29265.84
+CT00029,Neon Signal,series,action,33,1990,PG-13,273780187.94
+CT00028,Wild Protocol,movie,romance,119,2021,G,17886.92
+CT00132,Silent Harvest,moie,DOCUMENTARY,145,2016,PG-13,17937.26
+CT00146,Neon Harvest,SERIES,romance,36,1992,TV-MA,116679.77
+CT00096,Electric Echoes,series,DOCUMENTARY,58,2006,R,635455.58
+CT00099,Broken Signal,movie,comedy,130,2001,R,260730.49
+CT00013,Crimson Garden,series,animation,56,2023,PG,805879.89
+CT00063,Last Horizon,movie,animation,None,2019,TVMA,"$223,632.18"
+CT00031,Wild Protocol,series,horror,23,1990,PG,83851.47
+CT00127,Wild Tide,series,thriller,52,nan,PG-13,1702507.01
+CT00078,Neon Empire,documentary,romance,100,2007,PG-13,92073.33
+CT00066,,series,thriller,22,2014,TV-MA,47887.81
+CT00026,Broken Tide,series,drama,43,2018,TV-MA,1839921.62
+CT00122,Hidden Echoes ,series,documentary,54,2006,TV-MA,185742.9
+CT00049,Broken Horizon,movie,sci-fi,158,1994,R,835208.37
+CT00126,Broken Garden,movie,drama,104,1996,R,6614.53
+CT00111,Last Kingdom,live,action,93,2025,PG-13,319376.99
+CT00046,Midnight Empire,movie,romance,140,2015,PG,59197.98
+CT00073,Wild Kingdom,series,documentary,60,2010, R,72696.94
+CT00094,Neon Echoes,series,action,24,2006,N/A,2371.28
+CT00009,Hidden Tide,movie,sci-fi,160,2006,R,48182.95
+CT00019,Silent Horizon,movie,,109,2023,TV-MA,40643.58
+CT00147,Silent Kingdom,series,-,24,2003,R,60997.23
+CT00128,Crimson Garden,movie ,animation,115,2011,R,2570.83
+CT00018,Midnight Garden,series,thriller,48,2004,R,417899.68
+CT00092,Silent Tide,series,documentary,40,2004,G,26088.98
+CT00117,Silent Protocol,live,drama,127,2016,G,15092.01
+CT00021,Wild Empire,series,animation,31,2006,R,1160386.35
+CT00086,Wild Harvest,series,romance,42,2022,R,11933.42
+CT00105,Lost Protocol,series,thriller,40,2020,R,224334.17
+CT00074,Midnight Protocol,series,comedy,None,2011,PG,5566.4
+CT00091,Wild Circuit,series,sci-fi,22,2003,PG-13,356227.17
+CT00011,Broken Tide,series,documentary,56,2026,R,1248759.89
+CT00005,Electric Horizon,series,drama,42,2009,PG,24230.14
+CT00100,Last Signal,movie,sci-fi,170,2021,PG-13,125246.55
+CT00119,Last Protocol,movie,action,144,2020,PG-13,24875.36
+CT00075,Crimson Signal,movie,action,116,NULL,TV-MA,2099.49
+CT00084,Last Echoes,movie, horror,157,2007,G,1511904.92
+CT00098,Broken Signal,movie,horror,116,1995,G,181105.14
+CT00137,Last Harvest,series,horror,60,1993,G,81547.46
+CT00042,Silent Kingdom,live,drama,164,2010,PG-13,48844.9
+CT00053,Last Empire,movie,thriller,82,2015,PG-13,1037196.21
+CT00131,Crimson Echoes, movie,N/A,86,2020,PG-13,1969956.75
+CT00103,Lost Harvest,movie,documentary,167,2016,R,126683.06
+CT00010,Electric Echoes,Movie,sci-fi,133,2002,Tv-Ma,47731.09
+CT00055,Broken Garden,series,thriller,60,2010,TV-MA,20184.4
+CT00143,Electric Protocol,movie,thriller,154,1991,R,32381.19
+CT00022,Midnight Protocol,mvoie,action,80,2013,PG,1251891.37
+CT00088,Hidden Protocol,live,animation,91,2023,PG ,928247.89
+CT00064,Electric Circuit,movie,drama,120,1994,PG-13,80886.79

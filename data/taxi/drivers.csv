@@ -1,0 +1,27 @@
+driver_id,driver_name,vehicle_type,license_plate,hire_date,rating
+D00001,Ines Kim,sedan,UNK127,2023-01-25,4.34
+D00002,Chen Dubois,van,UEM580,2020-07-17,4.71
+D00003,Fatima Khan,ev,BWM827,2021-05-11,4.49
+D00004,Emma Brown,ev,GPT268,11 Oct 2019,4.66
+D00005,Fatima Nguyen,sedan,WKX189,2019-04-09,5.0
+D00006,Kenji Ivanov,suv,HNG537,2020-02-01,4.48
+D00007,Nora Silva,van,NLB187,"June 04, 2021",5.0
+D00008,Zoe Chen,sedan,SZZ811,2023-12-31,4.69
+D00009,Amara Smith,sedan,RYR807,2020-08-30,4.81
+D00009,Amara Smith,sedan,RYR807,2020-08-30,4.81
+D00010,Hugo Dubois, luxury,BZD129,2022-01-24,4899.54
+D00011,Aarav Nguyen,sedan,PSC394,16/01/2024,4.81
+D00012,Lucas Martin,van,UEB475,"July 15, 2024",5.0
+D00013,Amara Silva,ev,ALD980,2024-06-15,4.87
+D00014,Yuki Patel,sedan,KLT250,2019-08-30,5.0
+D00015,Liam Sato,suv,TBP931,2020-08-28,4.57
+D00016,Yuki Singh,sedan,UAD568,2023/07/21,4.44
+D00017,Aarav Nguyen,sedan,VDE354,2019-08-28,
+D00018,Noah Chen,sedan,LTU555,2024-05-04,4.87
+D00019,Priya Martin,ev,KHR245,2019-04-03,4.63
+D00020,Ines Martin,luxury,YBM220 ,"January 27, 2022",n/a
+D00021,Emma Haddad,suv,BDD574,22 Nov 2021,4.55
+D00022,Aarav Kim,sedan ,FXY193,2022-02-19,5.0
+D00023,Chen Smith,sedan,CXB425,26 Apr 2024,4.86
+D00024,Ines Patel,sedan,ZGZ612,2020-12-13,5.0
+D00025,Olivia Sato ,sedan,YGB245,30/08/2020,4.78

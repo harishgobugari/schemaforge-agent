@@ -1,0 +1,13 @@
+Unnamed: 0,port_code,port_name,latitude,longitude,avg_congestion_days
+0,AEJEA,Jebel Ali,25.01,55.06,0.01
+1,ESVLC,Valencia,39.45,-0.32,0.17
+2,AUSYD,Sydney,-33.97,151.21,0.9
+3,KRPUS,Busan,35.1,129.04,0.04
+4,SGSIN,Singapore,1.26,103.84,NA
+5,CNSHA,Shanghai,31.23,121.47,0.26
+6,INMUN,Mundra,22.74,69.7,0.99
+7,EGPSD,Port Said,31.26,32.3,1.07
+8,DEHAM,Hamburg,53.54,9.97,0.5
+9,BRSSZ,Santos,-23.96,-46.3,0.27
+10,NLRTM,Rotterdam,51.95,4.14,0.03
+11,USNYC,New York,40.67,-74.04,"1,20"

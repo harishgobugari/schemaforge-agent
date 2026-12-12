@@ -1,0 +1,52 @@
+order_id,customer_id,order_ts,status,channel,payment_method,shipping_country,discount_code,shipping_fee,order_total,is_gift
+O0000003,C000028,2026-03-20 16:36:49,shipped,marketplace,credit_card,NA,,0.0,166.84,true
+O0000014,C000028,2026-03-17 19:55:23,delivered,web,bank_transfer,?,WELCOME15,0.0,42.61,false
+O0000046,C000010,2026-12-08 06:12:45,delivered,marketplace,paypla,NL,,7.99,-,false
+O0000007,C000060,2026-01-26 11:26:12,delivered,mobile_app,credit_card,IN,,0.0,298.54,false
+O0000021,C000060,23/02/2026 11:52,delivered,web,paypal,FR,SAVE10,4.99,17.78,F
+O0000050,C000045,2025-10-14 08:15:39,delivered,mobile_app,credit_card,NL,,0.0,1157.98,false
+O0000011,C000039,2026-03-27 20:31:03,delivered,mobile_app,paypal,DE,FREESHIP,0.0,360.07,false
+O0000028,C000015,2025-11-22 06:25:45,N/A,mobile_app,paypal,DE,,0.0,144.53,no
+O0000019,C000043,19-Jan-2026 17:55:06, delivered,web,bank_transfer,US,,7.99,50.79,false
+O0000033,C000010,20251207 215840,delivered,mobile_app,credit_card,UK,,4.99,47.79,false
+O0000036,C000039,01/05/2026 21:21,delivered,mobile_app,payapl,US,BF25,0.0,83.21,false
+O0000018,C000015,01/11/2025 20:34,cancellled,web,credit_card,AU,,7.99,37.97,false
+O0000002,C000010,2026-11-13 14:26:29,delivered,mobile_app,paypal,CA,FREESHIP,0.0,127.67,false
+O0000022,C000028,2026-05-30 07:02:56,pending,marketplace,apple_pay,US,,0.0,292.0,no
+O0000004,C000031,2026-05-13 14:53:07,delivered,Web,paypal,UK,SAVE10,0.0,98.45,N
+O0000030,C000041,11-Dec-2026 12:55:48,delivered,mobile_app,credit_card,US,,0.0,388.7,N
+O0000015,C000020,2026-08-20 05:30:58,delivered,web,bank_transfer,FR,WELCOME15,4.99,28.66,false
+O0000026,C000056,2026/01/08 10:15:40,delivered,web,credit_card,US,,0.0,145.83,true
+O0000045,C000051,2026-03-13 17:59:47,delivered,web,apple_pay,CA,SAVE10,7.99,27.25,N
+O0000024,C000010,2026-02-09 11:58:38,delivered,mobile_app,bank_transfer,US,,0.0,712.19,false
+O0000038,C000022,2026-01-03 20:51:07,delivered,web,nan,US,,0.0,144.53,N
+O0000035,C000045,20261024 113809,delivered,web,credit_card,AU,,4.99,26.39,false
+O0000001,C000050,2026-01-20 21:17:16,delivered,web,paypal,FR,,0.0,137.59,false
+O0000044,C000035,2026-08-03 15:55:22,n/a,mobile_app,credit_card,US,,7.99,22.82,false
+O0000034,C000039,2026-09-07 08:14:00, delivered,mobile_app,credit_card,DE ,SAVE10,0.0,84.3,false
+O0000020,C000028,2026-05-06 07:01:25,delivered,web,paypal,FR,,0.0,668.94,false
+O0000023,C000018,2026-11-16 16:36:27,returned,web,credit_card,US,,4.99,53.66,false
+O0000032,C000028,2026-07-28 19:05:29,delivered,mobile_app,credit_card,ca,WELCOME15,0.0,nan,N
+O0000001,C000050,2026-01-20 21:17:16,delivered,web,paypal,FR,,0.0,137.59,false
+O0000017,C000054,2026-01-31 19:45:07,delivered,mobile_app,paypal,US,,7.99,29.39,false
+O0000043,C000011,2026-07-27 19:11:28,DELIVERED,marketplace,apple_pay,FR,,0.0,484.09,false
+O0000009,C000047,2026-01-08 05:58:07,null,marketplace,apple_pay,UK,,0.0,113.4,false
+O0000006,C000038,2025-12-04 09:17:38,delivered,mobile_app,bank_transfer,FR,FREESHIP,0.0,238.91,false
+O0000016,C000042,2026-11-09 11:16:03,delivered,web,bank_transfer,IN,,0.0,4221.3,false
+O0000025,C000028,2025-10-09 14:32:35,delivered,web,apple_pay,UK,,0.0,1042.2,false
+O0000049,C000011,2025-10-19 11:16:13,returned,web,bank_transfer,US,,0.0,310.46,F
+O0000013,C000028,9999-12-31,delivered,mobile_app,credit_card,NL,,0.00,332.56,false
+O0000010,C000049,2026-11-23 11:00:10,delivered,mobile_app,paypal,DE,,0.0,347910.0,false
+O0000029,C000037,13/02/2026 16:25,delivered,mobile_app,credit_card,DE,,0.0,675.14,false
+O0000041,C000028,2025-11-13 19:39:01,-,web,credit_card,US,,0.0,300.91,F
+O0000042,C000054,2026-10-14 18:08:41,returned,web,credit_card,US,,0.0,294.61,false
+O0000039,C000057,2026-07-13 03:24:17,delivered,nan,credit_card,US,,0.0,127.26,false
+O0000012,C000059,2025-10-22 06:53:28,delivered,mobile_app,credit_card,IN,,0.0,144.53,false
+O0000037,C000048,2026-11-30 21:45:00,delivered,web,credit_card,UK,,7.99,29.39,false
+O0000027,C000047,2026-02-15 20:57:41,delivered,marketplace,credit_card,US,,0.0,"302,55",false
+O0000040,C000028,2026-05-24 17:18:48,pending,web,credit_card,US,BF25,0.0,483.74,false
+O0000008,C000010,2026-01-27 19:10:51,delivered,web,paypal,US,,0.0,121.86,false
+O0000005,C000029,2025-10-06 09:40:56,cancelled,web,credit_card,ES,NA,"0,00",245.7,false
+O0000048,C000028,20251204 124414,deliverred,web,paypal,AU,NULL,0.0,409.49,false
+O0000031,C000013,2026-08-27 22:58:21,delivered,mobile_app,credit_card,US,FRESHIP,0.0,84.87,0
+O0000047,C000010,2026-08-27 17:31:12,delivered,mobile_app,bank_transfer,UK,WELCOME15,4.99,None,false
