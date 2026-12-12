@@ -7,7 +7,7 @@ name = "schemaforge-agent"
 version = "0.1.0"
 description = "Autonomous local Data Engineering agent using DuckDB and Ollama for schema profiling, self-healing SQL, and Bronze-to-Silver curation."
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.11"
 dependencies = [
     "duckdb>=2.0.1",
     "ollama>=0.6.5",
