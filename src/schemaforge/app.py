@@ -3,6 +3,7 @@ import random
 import shutil
 import subprocess
 import sys
+
 import duckdb
 import streamlit as st
 
@@ -59,10 +60,10 @@ if manifest_path.exists():
                 f"\n\n[Lakehouse Context & Answer Key Overview]\n"
                 f"{scope_desc}\n"
                 f"Detailed Domain Breakdown:\n" + "\n".join(domain_details) + "\n"
-                f"Refer to 'data/manifest.json' for full injected error details, row counts, and ground-truth answer keys. "
-                f"Use this context when profiling, auditing, or cleaning data across any of these domains."
+                "Refer to 'data/manifest.json' for full injected error details, row counts, and ground-truth answer keys. "
+                "Use this context when profiling, auditing, or cleaning data across any of these domains."
             )
-    except Exception:
+    except (json.JSONDecodeError, OSError):
         pass
 
 # Initialize session state
@@ -127,7 +128,7 @@ with st.sidebar:
             if "streaming" in active_doms:
                 sample_questions.append("Examine the streaming watch events and user billing records, handle schema drift, and materialize clean silver data.")
                 sample_questions.append("Profile streaming user engagement by device type and plan subscription level.")
-        except Exception:
+        except (json.JSONDecodeError, OSError):
             pass
 
     st.markdown("Click any sample question below to instantly ask the agent:")

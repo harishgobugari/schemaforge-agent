@@ -222,8 +222,7 @@ def write_jsonl(c, name, rows, kinds, post=None):
         recs = [post(r) for r in recs]
     fname = f"{name}.jsonl"
     with open(c.dir / fname, "w", encoding="utf-8") as f:
-        for r in recs:
-            f.write(json.dumps(r, default=str) + "\n")
+        f.writelines(json.dumps(r, default=str) + "\n" for r in recs)
     c.files.append({"file": f"{c.dir.name}/{fname}", "rows_written": len(recs), "columns": list(rows[0].keys())})
 
 
@@ -409,8 +408,8 @@ def gen_oil_gas(c):
             "spud_date": p_start.date() - timedelta(days=rng.randint(30, 900)),
             "latitude": lat0 + rng.gauss(0, 0.4), "longitude": lon0 + rng.gauss(0, 0.4),
             "status": rng.choices(["producing", "shut_in", "workover"], [88, 8, 4])[0]})
-        params[wid] = dict(qi=rng.uniform(250, 1600), D=rng.uniform(0.0006, 0.003), gor=rng.uniform(0.6, 3.5),
-                           wc0=rng.uniform(0.1, 0.5), choke=rng.choice([16, 20, 24, 32, 40, 48]))
+        params[wid] = {"qi": rng.uniform(250, 1600), "D": rng.uniform(0.0006, 0.003), "gor": rng.uniform(0.6, 3.5),
+                           "wc0": rng.uniform(0.1, 0.5), "choke": rng.choice([16, 20, 24, 32, 40, 48])}
 
     prod = []
     for w in wells:
@@ -498,7 +497,7 @@ FLAGS = ["Panama", "Liberia", "Marshall Islands", "Singapore", "Malta", "Hong Ko
 
 
 def haversine_nm(a, b):
-    (la1, lo1), (la2, lo2) = map(lambda p: (math.radians(p[1]), math.radians(p[2])), (a, b))
+    (la1, lo1), (la2, lo2) = ((math.radians(p[1]), math.radians(p[2])) for p in (a, b))
     h = math.sin((la2 - la1) / 2) ** 2 + math.cos(la1) * math.cos(la2) * math.sin((lo2 - lo1) / 2) ** 2
     return 2 * 3440.065 * math.asin(math.sqrt(h))
 
