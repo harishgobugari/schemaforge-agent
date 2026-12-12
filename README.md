@@ -91,12 +91,16 @@ cd schemaforge-agent
 uv sync
 ```
 
-### Seeding Test Data
+### Generating Messy Data & Testing Domains
 
-Populate the Bronze landing zone with sample messy datasets (duplicates, mixed date formats, dirty currency strings):
+SchemaForge includes a robust data generator in `scripts/generate_messy_data.py` covering 5 business domains (`taxi`, `ecommerce`, `oil_gas`, `shipping`, `streaming`) with configurable row counts, messiness levels, and reproducible seeds:
 
 ```bash
-uv run python scripts/seed_data.py
+python scripts/generate_messy_data.py                      # all domains, random size and messiness
+python scripts/generate_messy_data.py --domains taxi shipping  # specific domains
+python scripts/generate_messy_data.py --rows 20000 --mess 0.8  # control size and messiness
+python scripts/generate_messy_data.py --mess 0                 # clean baseline for comparison
+python scripts/generate_messy_data.py --seed 42                # reproducible run
 ```
 
 ---
@@ -105,7 +109,7 @@ uv run python scripts/seed_data.py
 
 ### 1. Interactive Streamlit Web UI
 
-Launch the Streamlit web application to inspect bronze files, chat with the SchemaForge agent, watch live tool-calling execution traces, and query clean silver Parquet tables:
+Launch the Streamlit web application. **On first startup per session, the app automatically cleans `data/bronze` and `data/silver`, and generates a new random messy multi-domain dataset** (with full context injected into the agent's system prompt and domain-aware sample prompt buttons in the sidebar):
 
 ```bash
 uv run streamlit run src/schemaforge/app.py
